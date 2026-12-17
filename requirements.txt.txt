@@ -1,0 +1,6 @@
+# Core deep learning & computer vision dependencies
+numpy
+opencv-python
+tensorflow
+matplotlib
+Pillow
